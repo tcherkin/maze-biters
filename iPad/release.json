@@ -1,120 +1,95 @@
 {
   "version": 2,
-  "product": "Maze Biters iPad Web",
+  "product": "Star Biters iPad Web",
   "engine": "Unity 6000.6.3f1",
-  "baseCommit": "e58d32a8c65e637dd09291b1d0975a3ecb3d41a2",
-  "buildGuid": "df3055821c294116afbdb8e63ca2b401",
-  "assetManifest": "StreamingAssets/WebPayload/manifest-df3055821c294116afbdb8e63ca2b401.json",
-  "sourceFiles": 989,
-  "runtimeFiles": 1266,
+  "baseCommit": "50f2e6c82ced783138aca87c599088c96f8b5f75",
+  "buildGuid": "d1979746cc794a8ca71e2097090414e0",
+  "assetManifest": "StreamingAssets/WebPayload/manifest-d1979746cc794a8ca71e2097090414e0.json",
+  "sourceFiles": 0,
+  "runtimeFiles": 1279,
   "repositoryOnlyFiles": [
     ".gitattributes"
   ],
   "currentFiles": [
     {
-      "path": "Build/15e4f22a952dd06d6e11fab932c53237c3c93b4767ef1d9f6b7c54e5b9838d83.framework.js.unityweb",
-      "bytes": 77975,
-      "sha256": "15e4f22a952dd06d6e11fab932c53237c3c93b4767ef1d9f6b7c54e5b9838d83"
-    },
-    {
-      "path": "Build/2fa84e8aefb21b4d39ed1fd2a3d7877f399a753be1e1e6945fd627e2352bf97c.loader.js",
+      "path": "Build/13a0ae31bb76894d7cce117a949fee4379447e08b4cb7ab60862c7843d7671b3.loader.js",
       "bytes": 48779,
-      "sha256": "2fa84e8aefb21b4d39ed1fd2a3d7877f399a753be1e1e6945fd627e2352bf97c"
+      "sha256": "13a0ae31bb76894d7cce117a949fee4379447e08b4cb7ab60862c7843d7671b3"
     },
     {
-      "path": "Build/8eb25b0b8367a95b325ddb1a952c4a7cfb3ec4f57d91aee10af13064909bbe8e.data.unityweb",
-      "bytes": 47530612,
-      "sha256": "8eb25b0b8367a95b325ddb1a952c4a7cfb3ec4f57d91aee10af13064909bbe8e"
+      "path": "Build/4efc36e4ca2df47e3778bc90d197e0858602d33ea2a4a8d42000aa2d1201b38f.wasm.unityweb",
+      "bytes": 8078505,
+      "sha256": "4efc36e4ca2df47e3778bc90d197e0858602d33ea2a4a8d42000aa2d1201b38f"
     },
     {
-      "path": "Build/c3d5823eaefa8e1cd21e913c84f435be7283656d5aec17312e3da532c5a4a778.wasm.unityweb",
-      "bytes": 7084796,
-      "sha256": "c3d5823eaefa8e1cd21e913c84f435be7283656d5aec17312e3da532c5a4a778"
+      "path": "Build/dbce30e54524ec53ac18a307474f1115446fb6a9eb8c9a64492aeff42794f7ec.framework.js.unityweb",
+      "bytes": 78130,
+      "sha256": "dbce30e54524ec53ac18a307474f1115446fb6a9eb8c9a64492aeff42794f7ec"
+    },
+    {
+      "path": "Build/f646c1fa778fac5ab63eea1963ef7ecda468518d769a70027593509d123c62b5.data.unityweb",
+      "bytes": 52012764,
+      "sha256": "f646c1fa778fac5ab63eea1963ef7ecda468518d769a70027593509d123c62b5"
     },
     {
       "path": "README.md",
-      "bytes": 25537,
-      "sha256": "ca8198c8849090b326a6bdb5259ec5aeec4436917b4d4d9d0f782082aadfa4e3"
+      "bytes": 1749,
+      "sha256": "0de766311fb914a6e47cb021df089e72ef6e0fcd17268ea5bf66a41a4fbe5953"
     },
     {
-      "path": "Source/maze-biters-ipad-web-source.zip",
-      "bytes": 46572454,
-      "sha256": "2b67449f584e8e8332d8a93f7dd20d1bfc3d796b9f5c0b8d2e7496a483a0bb52"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/manifest-df3055821c294116afbdb8e63ca2b401.json",
-      "bytes": 600857,
-      "sha256": "9089ecef4d09f5559714b7e3ca67d62e00dc8cf89ae57f8a914a19f91033569e"
+      "path": "StreamingAssets/WebPayload/manifest-d1979746cc794a8ca71e2097090414e0.json",
+      "bytes": 604591,
+      "sha256": "51b7778b10f61230d4b0542ce19c150e6dbe6c0dbf0550669cd1c2bfb1183adc"
     },
     {
       "path": "StreamingAssets/WebPayload/manifest.json",
-      "bytes": 600857,
-      "sha256": "9089ecef4d09f5559714b7e3ca67d62e00dc8cf89ae57f8a914a19f91033569e"
+      "bytes": 604591,
+      "sha256": "51b7778b10f61230d4b0542ce19c150e6dbe6c0dbf0550669cd1c2bfb1183adc"
     },
     {
-      "path": "StreamingAssets/WebPayload/menu-3e85cff655f4d4d7de88.mbpack.gz",
-      "bytes": 5208251,
-      "sha256": "3e85cff655f4d4d7de88d11fb559e677557a331f9194e7a9a8b71e9714c93093"
+      "path": "StreamingAssets/WebPayload/menu-035004375d16b717f7d3.mbpack.gz",
+      "bytes": 835831,
+      "sha256": "035004375d16b717f7d3590c8cf41f6b59e055a4b2422e2cb31d88e89109814d"
     },
     {
-      "path": "StreamingAssets/WebPayload/menu-4d3444e3f5b0fa1eb23a.mbpack.gz",
-      "bytes": 6877497,
-      "sha256": "4d3444e3f5b0fa1eb23a42211b06acf686193a4673abeab298bbf71cc1b0fc5a"
+      "path": "StreamingAssets/WebPayload/menu-4b8217b0803260df9b28.mbpack.gz",
+      "bytes": 6727422,
+      "sha256": "4b8217b0803260df9b28c18f7a4c324756df5ba9f0a1498459fcd6f262b05fa0"
     },
     {
-      "path": "StreamingAssets/WebPayload/menu-930d3d45161728e5b723.mbpack.gz",
-      "bytes": 7327725,
-      "sha256": "930d3d45161728e5b723e626525cfb01b6b6e8c291ecd7c2bd50d69142695aaa"
+      "path": "StreamingAssets/WebPayload/menu-a48f2d6ebc077adcc95f.mbpack.gz",
+      "bytes": 7348572,
+      "sha256": "a48f2d6ebc077adcc95f27582dcda0bea725db5b0fce05132c5c42ea1483929a"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-16e77692d2c803e461d8.mbpack.gz",
-      "bytes": 445955,
-      "sha256": "16e77692d2c803e461d8fc55b1827ccdae241b3512caf817ff6249defd35a33b"
+      "path": "StreamingAssets/WebPayload/menu-dfd6fe10029a419796cb.mbpack.gz",
+      "bytes": 6317778,
+      "sha256": "dfd6fe10029a419796cb9aa1ac641857377c469620c8ae07faa875ab4461013c"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-1f608e49795f54b79d14.mbpack.gz",
-      "bytes": 5899181,
-      "sha256": "1f608e49795f54b79d143220188b27f40f22c0c020c9047ce0414e9213c5b740"
+      "path": "StreamingAssets/WebPayload/runtime-065c749a7df34af024a2.mbpack.gz",
+      "bytes": 6529723,
+      "sha256": "065c749a7df34af024a2240ecbf446d604ccf2fe94140dd5a84451f066640e84"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-235a26b94ca000d214b1.mbpack.gz",
-      "bytes": 7528368,
-      "sha256": "235a26b94ca000d214b1338f33df35996fa64690ed8ea3e4bd2538c30d677344"
+      "path": "StreamingAssets/WebPayload/runtime-1e51adc69eabbee67dfb.mbpack.gz",
+      "bytes": 256981,
+      "sha256": "1e51adc69eabbee67dfb7f2371e76b73566a8ea900041d3e008005299a7ad585"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-23d1b16003ca07447291.mbpack.gz",
-      "bytes": 2053213,
-      "sha256": "23d1b16003ca0744729167f1bd52208c4c599d0039382ba3a2c6747997d84120"
+      "path": "StreamingAssets/WebPayload/runtime-1edd3cec2dbc86849420.mbpack.gz",
+      "bytes": 7996753,
+      "sha256": "1edd3cec2dbc86849420a9ed2a27ea2c179cb147cac2866cdb311710f93a0b34"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-34811bd1f3ed6a7afa16.mbpack.gz",
-      "bytes": 383424,
-      "sha256": "34811bd1f3ed6a7afa16846e6297ae60447755077dff3f00266e3f183945cf7e"
+      "path": "StreamingAssets/WebPayload/runtime-2b42e18369b3ce4b79be.mbpack.gz",
+      "bytes": 2037600,
+      "sha256": "2b42e18369b3ce4b79bed20fa66c5de3e325e8b2394320b9c5b0bd6b84865ffc"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-37b1828fcb52b35bf515.mbpack.gz",
-      "bytes": 6617524,
-      "sha256": "37b1828fcb52b35bf5159fd8594b12c6bb88fcb0277f78a48563b97e43b8ebdd"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-37d01fe3f2449356e588.mbpack.gz",
-      "bytes": 1676294,
-      "sha256": "37d01fe3f2449356e5889b44fea042929bf21cc42677d16ade7cf41bf0b99048"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-3a6f733e67f95ea7fc6e.mbpack.gz",
-      "bytes": 5901199,
-      "sha256": "3a6f733e67f95ea7fc6ee7cf58d82de915ff5692c2564c797009b803401ab5e5"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-3b33d09f4a994af0a2c6.mbpack.gz",
-      "bytes": 2095955,
-      "sha256": "3b33d09f4a994af0a2c6fc3349ed223779f9f3925a7a7348c6204dec7f2d0abe"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-3e4ef1754c04dc6d0f3a.mbpack.gz",
-      "bytes": 5579187,
-      "sha256": "3e4ef1754c04dc6d0f3a8063081ad4872368ce70fb6c79ceb28c660284b3fbb2"
+      "path": "StreamingAssets/WebPayload/runtime-32a6e5c55d0d531bc992.mbpack.gz",
+      "bytes": 7235822,
+      "sha256": "32a6e5c55d0d531bc992f32818ac88d7eb34a82b5b11814e6d89b1d80d0ad633"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-4000444f13c26bd3964c.mbpack.gz",
@@ -122,9 +97,14 @@
       "sha256": "4000444f13c26bd3964c480f16fd5d7c707e45b5cea4e558b8e63e09e89a987f"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-4680c8a0c396ae5ff44c.mbpack.gz",
-      "bytes": 8147556,
-      "sha256": "4680c8a0c396ae5ff44c67eb77dee039a47781d367a7a31ce9b72a3c7c65161a"
+      "path": "StreamingAssets/WebPayload/runtime-4148cd8b30b5da476935.mbpack.gz",
+      "bytes": 1378511,
+      "sha256": "4148cd8b30b5da4769354e28bb26edad93ea78622b931e0749d108fd116b18aa"
+    },
+    {
+      "path": "StreamingAssets/WebPayload/runtime-47121dcde6ecd1d02a71.mbpack.gz",
+      "bytes": 3198474,
+      "sha256": "47121dcde6ecd1d02a7181a709be0ddb62f00e47d648d4f978101728ef1023e5"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-4c1d31de297d3311334c.mbpack.gz",
@@ -132,19 +112,14 @@
       "sha256": "4c1d31de297d3311334c4a3e21e7e10d552af1a0d56b1994df8958154ccab971"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-4f066d10f7e840f8b3d8.mbpack.gz",
-      "bytes": 2547906,
-      "sha256": "4f066d10f7e840f8b3d8244aa76da0f71ce382bd03392e3053d6674eaa6a2599"
-    },
-    {
       "path": "StreamingAssets/WebPayload/runtime-507933ee6ef49082389e.mbpack.gz",
       "bytes": 295336,
       "sha256": "507933ee6ef49082389e611195a03193d4579969ee17df84b71d72ad8bdd24ec"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-593cefbc84a579edc37f.mbpack.gz",
-      "bytes": 6463359,
-      "sha256": "593cefbc84a579edc37f5cc938139e98cdd2d76ccc5159eb7dd91446d52eaa91"
+      "path": "StreamingAssets/WebPayload/runtime-54b01c5f8f6e2afe3532.mbpack.gz",
+      "bytes": 8368413,
+      "sha256": "54b01c5f8f6e2afe353237d54d0f2fc4e4a875d95f57ff6624912537ff47e8a0"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-5f882fa282236a0152b5.mbpack.gz",
@@ -157,19 +132,9 @@
       "sha256": "6366ffa0879a87a6e64e329aa5450fcbb1abf4815ee7bc88529fdcf728bbcb0a"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-679c513cb45d6202aaac.mbpack.gz",
-      "bytes": 7790744,
-      "sha256": "679c513cb45d6202aaaca413eb31ab38c04a03161ddce51587c89ddf56c5b4a0"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-6a1d38d6de92f75a8ddc.mbpack.gz",
-      "bytes": 2143119,
-      "sha256": "6a1d38d6de92f75a8ddc3c0721d683ca7e340d454f6af2bc65ccfac3c09a39b7"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-6b78e9ca484af57b9359.mbpack.gz",
-      "bytes": 256810,
-      "sha256": "6b78e9ca484af57b9359c2f1606348ea9e68aed234f1ce92bb399965758c2819"
+      "path": "StreamingAssets/WebPayload/runtime-6690cc335080771544aa.mbpack.gz",
+      "bytes": 1232271,
+      "sha256": "6690cc335080771544aa36167103cda552f4b166c5b4324fee5b62f3041ea453"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-7217fad2710833c5773b.mbpack.gz",
@@ -182,9 +147,14 @@
       "sha256": "7375b805586be6bcbbf63dd4d7779542013ea3e088523ded1f49161f6b089d0c"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-7a6fa47f562a279e6a1b.mbpack.gz",
-      "bytes": 1298245,
-      "sha256": "7a6fa47f562a279e6a1b84913308bdda812a67375f0fe750d5d43987dd43a9b7"
+      "path": "StreamingAssets/WebPayload/runtime-75bf6d633dffdda1a1c0.mbpack.gz",
+      "bytes": 8159611,
+      "sha256": "75bf6d633dffdda1a1c01d0fc748d9d28c06f4965933812dd936e1e23cbfffd8"
+    },
+    {
+      "path": "StreamingAssets/WebPayload/runtime-7639d24a93cff9e3bb60.mbpack.gz",
+      "bytes": 2603202,
+      "sha256": "7639d24a93cff9e3bb607ddd1b9cdd45a492cf9f2206bf74f6ed874480f21407"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-8650e6782181170613c0.mbpack.gz",
@@ -192,19 +162,14 @@
       "sha256": "8650e6782181170613c06040be7da3857b1e2eb328e02a1429dbae2baf760b03"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-8feb01b7267e1f465acb.mbpack.gz",
-      "bytes": 337818,
-      "sha256": "8feb01b7267e1f465acb9db81839d528bc9f9d6177894909823434a8a3ac561e"
+      "path": "StreamingAssets/WebPayload/runtime-90af4bc85c6e836e821e.mbpack.gz",
+      "bytes": 9134341,
+      "sha256": "90af4bc85c6e836e821e040064a4368198ba2e5b415e69912fa82189e244bcad"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-9862bea706c70c4bc554.mbpack.gz",
-      "bytes": 4659099,
-      "sha256": "9862bea706c70c4bc554ca54070a4c65de3936aaedcea76a47f2927e6101c46c"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-99e8bba9c02d38a3dbd8.mbpack.gz",
-      "bytes": 1289087,
-      "sha256": "99e8bba9c02d38a3dbd84e1058f2d86f0d8b2b8682f27f77a29f6e848f81ce7b"
+      "path": "StreamingAssets/WebPayload/runtime-958714864330f020e65f.mbpack.gz",
+      "bytes": 273311,
+      "sha256": "958714864330f020e65fde515e30aa29ca61e8384782aea780cdd3a67f7c1aa0"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-9c8f6489c16c80056f43.mbpack.gz",
@@ -212,24 +177,24 @@
       "sha256": "9c8f6489c16c80056f43bc1982e303f95cf8d66b5401f31f29134a8ff3b2128f"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-a59ab63898cddad99a54.mbpack.gz",
-      "bytes": 7831389,
-      "sha256": "a59ab63898cddad99a5453afe11fa03238fa136eef867208833285ae9ec34621"
+      "path": "StreamingAssets/WebPayload/runtime-a12fdd6328737e181a72.mbpack.gz",
+      "bytes": 8051409,
+      "sha256": "a12fdd6328737e181a7208921c67273a82e13553ef6d602872c5aaadb9a2b61d"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-b1ab8b20178dd6e3fe59.mbpack.gz",
-      "bytes": 6634542,
-      "sha256": "b1ab8b20178dd6e3fe598ff2524e21ab67e1b2f7b59519d10766b4d16410858f"
+      "path": "StreamingAssets/WebPayload/runtime-a1d889e56d7e23315693.mbpack.gz",
+      "bytes": 348478,
+      "sha256": "a1d889e56d7e23315693cace1abfef4d4df27f306e986fdaa3a806218a5422cc"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-b355efac1a4cdefafcc2.mbpack.gz",
-      "bytes": 8634837,
-      "sha256": "b355efac1a4cdefafcc262b5d242d866b93488c38d429efe429432dadf84c434"
+      "path": "StreamingAssets/WebPayload/runtime-a47cd4bb83978d197ed9.mbpack.gz",
+      "bytes": 7794749,
+      "sha256": "a47cd4bb83978d197ed96f7de5064ceffa6687f1f475b404d2ac758b39c4fd4e"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-b9cc7559a92738835806.mbpack.gz",
-      "bytes": 7927458,
-      "sha256": "b9cc7559a92738835806a417927d4511b32873f030bcd717e732dc762a023c01"
+      "path": "StreamingAssets/WebPayload/runtime-af078b63eff7fd3449b5.mbpack.gz",
+      "bytes": 2125076,
+      "sha256": "af078b63eff7fd3449b530f063f872661fdb6035c519ee018eb967837e97f98c"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-ba65f141d4d1885dc0d8.mbpack.gz",
@@ -237,24 +202,29 @@
       "sha256": "ba65f141d4d1885dc0d89dc9cbcff365c642b97bb2c5f514abaa1ed5c371e42c"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-c7a6da986fd1aca48d8a.mbpack.gz",
-      "bytes": 4140101,
-      "sha256": "c7a6da986fd1aca48d8a29382488478699bb8a13beef93794ae4bdefffa34a00"
+      "path": "StreamingAssets/WebPayload/runtime-c5b78177d722d94b72bf.mbpack.gz",
+      "bytes": 531308,
+      "sha256": "c5b78177d722d94b72bf298c90ac03dde8a2d22e85eea5207318093e9bf4248c"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-c97359896be93a06f717.mbpack.gz",
-      "bytes": 7283422,
-      "sha256": "c97359896be93a06f717010422e47086a555c654b134684565a9ebaf2a9b08ae"
+      "path": "StreamingAssets/WebPayload/runtime-c7b4d9b04751b2fc13b0.mbpack.gz",
+      "bytes": 7744174,
+      "sha256": "c7b4d9b04751b2fc13b041af155edb1899ed83f0107326a2bb0fd84bf2caef38"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-daf24f9875cbe04e7a07.mbpack.gz",
-      "bytes": 6138995,
-      "sha256": "daf24f9875cbe04e7a070ce513ab1438b2da940ec895122c95d1fc085e369773"
+      "path": "StreamingAssets/WebPayload/runtime-c825f202cdcbf5f5256b.mbpack.gz",
+      "bytes": 8252901,
+      "sha256": "c825f202cdcbf5f5256b166dfde2396545aa2db667caeb3cc282d9e90101c948"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-de87ac69eb26204c1fd7.mbpack.gz",
-      "bytes": 4601965,
-      "sha256": "de87ac69eb26204c1fd7cedaa02827cbc455ff2c5858c0e214a645a84cd1c02c"
+      "path": "StreamingAssets/WebPayload/runtime-c8ef0ce0eb70432e6f03.mbpack.gz",
+      "bytes": 445643,
+      "sha256": "c8ef0ce0eb70432e6f03c861a98c9af29b7763634dcbe87f50bfe1659088fdda"
+    },
+    {
+      "path": "StreamingAssets/WebPayload/runtime-dd437b29d37258d259d2.mbpack.gz",
+      "bytes": 8370252,
+      "sha256": "dd437b29d37258d259d2d5ce5a0d46eac502d75335b17c0b96b7d12bd3c24508"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-e16cd972da2c6ec3a884.mbpack.gz",
@@ -262,9 +232,19 @@
       "sha256": "e16cd972da2c6ec3a88415a752fa41ec163a5354d60ad6e6961db525d1f97226"
     },
     {
+      "path": "StreamingAssets/WebPayload/runtime-eaddfa5db0c4d78b91aa.mbpack.gz",
+      "bytes": 2126088,
+      "sha256": "eaddfa5db0c4d78b91aa7a5219dcc552ac935f92ceda2d0ae3bec0e78eed9c8b"
+    },
+    {
       "path": "StreamingAssets/WebPayload/runtime-f0b45655af74f8918a05.mbpack.gz",
       "bytes": 58739,
       "sha256": "f0b45655af74f8918a05f840239a8c5f082b58ffbf585da103658697566d60ee"
+    },
+    {
+      "path": "StreamingAssets/WebPayload/runtime-f99effd72cb406b7a366.mbpack.gz",
+      "bytes": 7792875,
+      "sha256": "f99effd72cb406b7a3667c291d09f86b72c398c197de1e113d1f7e81ab65c6c9"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-fb5b2c5c7940dd66788b.mbpack.gz",
@@ -284,86 +264,46 @@
     {
       "path": "build-info.json",
       "bytes": 144,
-      "sha256": "dd80d2f9545dea577e9cd4456365a5bf949f1e48c4b4d9de67be5612d0669b7e"
+      "sha256": "4b0fcbe1e7e80f1cd1052959c721f9a038663eb270b1216b3755e4fef102fbc1"
     },
     {
       "path": "index.html",
-      "bytes": 7452,
-      "sha256": "77ac1732e572ed2f97b2977a32a17d30b59c3b7cca18a583837191f2d938cec4"
+      "bytes": 9509,
+      "sha256": "c263c9fc829a30af0a91e2842d01d77cddc0cc0bfc4ef9f25fbfd1c788787b68"
     }
   ],
   "compatibilityFiles": [
     {
-      "path": "Build/0fd4384e4668d8d4bc4d7e472c9b8599a43328b64ebea4f5c473f6f4641b1226.framework.js.unityweb",
-      "bytes": 77975,
-      "sha256": "0fd4384e4668d8d4bc4d7e472c9b8599a43328b64ebea4f5c473f6f4641b1226"
-    },
-    {
-      "path": "Build/42b24cce29d786258aaac141ba180dc535b4c08d116d95757a0a5625cfb0cdae.wasm.unityweb",
-      "bytes": 7082126,
-      "sha256": "42b24cce29d786258aaac141ba180dc535b4c08d116d95757a0a5625cfb0cdae"
-    },
-    {
-      "path": "Build/4b61439cc80e9c1c22daf34521d9a30e0aa971fc19b51a61e0c635b4ff139cc0.data.unityweb",
-      "bytes": 47530077,
-      "sha256": "4b61439cc80e9c1c22daf34521d9a30e0aa971fc19b51a61e0c635b4ff139cc0"
-    },
-    {
-      "path": "Build/643ad3682fe720f2daa72afafc92c8702c04f6d86b3b9d8cedaea09507930224.loader.js",
-      "bytes": 48779,
-      "sha256": "643ad3682fe720f2daa72afafc92c8702c04f6d86b3b9d8cedaea09507930224"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/manifest-04a6d89aa8014d28a0e1a743782ea2f5.json",
-      "bytes": 600857,
-      "sha256": "9089ecef4d09f5559714b7e3ca67d62e00dc8cf89ae57f8a914a19f91033569e"
+      "path": "Source/maze-biters-ipad-web-source.zip",
+      "bytes": 46572454,
+      "sha256": "2b67449f584e8e8332d8a93f7dd20d1bfc3d796b9f5c0b8d2e7496a483a0bb52"
     }
   ],
   "files": [
     {
-      "path": "Build/0fd4384e4668d8d4bc4d7e472c9b8599a43328b64ebea4f5c473f6f4641b1226.framework.js.unityweb",
-      "bytes": 77975,
-      "sha256": "0fd4384e4668d8d4bc4d7e472c9b8599a43328b64ebea4f5c473f6f4641b1226"
-    },
-    {
-      "path": "Build/15e4f22a952dd06d6e11fab932c53237c3c93b4767ef1d9f6b7c54e5b9838d83.framework.js.unityweb",
-      "bytes": 77975,
-      "sha256": "15e4f22a952dd06d6e11fab932c53237c3c93b4767ef1d9f6b7c54e5b9838d83"
-    },
-    {
-      "path": "Build/2fa84e8aefb21b4d39ed1fd2a3d7877f399a753be1e1e6945fd627e2352bf97c.loader.js",
+      "path": "Build/13a0ae31bb76894d7cce117a949fee4379447e08b4cb7ab60862c7843d7671b3.loader.js",
       "bytes": 48779,
-      "sha256": "2fa84e8aefb21b4d39ed1fd2a3d7877f399a753be1e1e6945fd627e2352bf97c"
+      "sha256": "13a0ae31bb76894d7cce117a949fee4379447e08b4cb7ab60862c7843d7671b3"
     },
     {
-      "path": "Build/42b24cce29d786258aaac141ba180dc535b4c08d116d95757a0a5625cfb0cdae.wasm.unityweb",
-      "bytes": 7082126,
-      "sha256": "42b24cce29d786258aaac141ba180dc535b4c08d116d95757a0a5625cfb0cdae"
+      "path": "Build/4efc36e4ca2df47e3778bc90d197e0858602d33ea2a4a8d42000aa2d1201b38f.wasm.unityweb",
+      "bytes": 8078505,
+      "sha256": "4efc36e4ca2df47e3778bc90d197e0858602d33ea2a4a8d42000aa2d1201b38f"
     },
     {
-      "path": "Build/4b61439cc80e9c1c22daf34521d9a30e0aa971fc19b51a61e0c635b4ff139cc0.data.unityweb",
-      "bytes": 47530077,
-      "sha256": "4b61439cc80e9c1c22daf34521d9a30e0aa971fc19b51a61e0c635b4ff139cc0"
+      "path": "Build/dbce30e54524ec53ac18a307474f1115446fb6a9eb8c9a64492aeff42794f7ec.framework.js.unityweb",
+      "bytes": 78130,
+      "sha256": "dbce30e54524ec53ac18a307474f1115446fb6a9eb8c9a64492aeff42794f7ec"
     },
     {
-      "path": "Build/643ad3682fe720f2daa72afafc92c8702c04f6d86b3b9d8cedaea09507930224.loader.js",
-      "bytes": 48779,
-      "sha256": "643ad3682fe720f2daa72afafc92c8702c04f6d86b3b9d8cedaea09507930224"
-    },
-    {
-      "path": "Build/8eb25b0b8367a95b325ddb1a952c4a7cfb3ec4f57d91aee10af13064909bbe8e.data.unityweb",
-      "bytes": 47530612,
-      "sha256": "8eb25b0b8367a95b325ddb1a952c4a7cfb3ec4f57d91aee10af13064909bbe8e"
-    },
-    {
-      "path": "Build/c3d5823eaefa8e1cd21e913c84f435be7283656d5aec17312e3da532c5a4a778.wasm.unityweb",
-      "bytes": 7084796,
-      "sha256": "c3d5823eaefa8e1cd21e913c84f435be7283656d5aec17312e3da532c5a4a778"
+      "path": "Build/f646c1fa778fac5ab63eea1963ef7ecda468518d769a70027593509d123c62b5.data.unityweb",
+      "bytes": 52012764,
+      "sha256": "f646c1fa778fac5ab63eea1963ef7ecda468518d769a70027593509d123c62b5"
     },
     {
       "path": "README.md",
-      "bytes": 25537,
-      "sha256": "ca8198c8849090b326a6bdb5259ec5aeec4436917b4d4d9d0f782082aadfa4e3"
+      "bytes": 1749,
+      "sha256": "0de766311fb914a6e47cb021df089e72ef6e0fcd17268ea5bf66a41a4fbe5953"
     },
     {
       "path": "Source/maze-biters-ipad-web-source.zip",
@@ -371,84 +311,59 @@
       "sha256": "2b67449f584e8e8332d8a93f7dd20d1bfc3d796b9f5c0b8d2e7496a483a0bb52"
     },
     {
-      "path": "StreamingAssets/WebPayload/manifest-04a6d89aa8014d28a0e1a743782ea2f5.json",
-      "bytes": 600857,
-      "sha256": "9089ecef4d09f5559714b7e3ca67d62e00dc8cf89ae57f8a914a19f91033569e"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/manifest-df3055821c294116afbdb8e63ca2b401.json",
-      "bytes": 600857,
-      "sha256": "9089ecef4d09f5559714b7e3ca67d62e00dc8cf89ae57f8a914a19f91033569e"
+      "path": "StreamingAssets/WebPayload/manifest-d1979746cc794a8ca71e2097090414e0.json",
+      "bytes": 604591,
+      "sha256": "51b7778b10f61230d4b0542ce19c150e6dbe6c0dbf0550669cd1c2bfb1183adc"
     },
     {
       "path": "StreamingAssets/WebPayload/manifest.json",
-      "bytes": 600857,
-      "sha256": "9089ecef4d09f5559714b7e3ca67d62e00dc8cf89ae57f8a914a19f91033569e"
+      "bytes": 604591,
+      "sha256": "51b7778b10f61230d4b0542ce19c150e6dbe6c0dbf0550669cd1c2bfb1183adc"
     },
     {
-      "path": "StreamingAssets/WebPayload/menu-3e85cff655f4d4d7de88.mbpack.gz",
-      "bytes": 5208251,
-      "sha256": "3e85cff655f4d4d7de88d11fb559e677557a331f9194e7a9a8b71e9714c93093"
+      "path": "StreamingAssets/WebPayload/menu-035004375d16b717f7d3.mbpack.gz",
+      "bytes": 835831,
+      "sha256": "035004375d16b717f7d3590c8cf41f6b59e055a4b2422e2cb31d88e89109814d"
     },
     {
-      "path": "StreamingAssets/WebPayload/menu-4d3444e3f5b0fa1eb23a.mbpack.gz",
-      "bytes": 6877497,
-      "sha256": "4d3444e3f5b0fa1eb23a42211b06acf686193a4673abeab298bbf71cc1b0fc5a"
+      "path": "StreamingAssets/WebPayload/menu-4b8217b0803260df9b28.mbpack.gz",
+      "bytes": 6727422,
+      "sha256": "4b8217b0803260df9b28c18f7a4c324756df5ba9f0a1498459fcd6f262b05fa0"
     },
     {
-      "path": "StreamingAssets/WebPayload/menu-930d3d45161728e5b723.mbpack.gz",
-      "bytes": 7327725,
-      "sha256": "930d3d45161728e5b723e626525cfb01b6b6e8c291ecd7c2bd50d69142695aaa"
+      "path": "StreamingAssets/WebPayload/menu-a48f2d6ebc077adcc95f.mbpack.gz",
+      "bytes": 7348572,
+      "sha256": "a48f2d6ebc077adcc95f27582dcda0bea725db5b0fce05132c5c42ea1483929a"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-16e77692d2c803e461d8.mbpack.gz",
-      "bytes": 445955,
-      "sha256": "16e77692d2c803e461d8fc55b1827ccdae241b3512caf817ff6249defd35a33b"
+      "path": "StreamingAssets/WebPayload/menu-dfd6fe10029a419796cb.mbpack.gz",
+      "bytes": 6317778,
+      "sha256": "dfd6fe10029a419796cb9aa1ac641857377c469620c8ae07faa875ab4461013c"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-1f608e49795f54b79d14.mbpack.gz",
-      "bytes": 5899181,
-      "sha256": "1f608e49795f54b79d143220188b27f40f22c0c020c9047ce0414e9213c5b740"
+      "path": "StreamingAssets/WebPayload/runtime-065c749a7df34af024a2.mbpack.gz",
+      "bytes": 6529723,
+      "sha256": "065c749a7df34af024a2240ecbf446d604ccf2fe94140dd5a84451f066640e84"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-235a26b94ca000d214b1.mbpack.gz",
-      "bytes": 7528368,
-      "sha256": "235a26b94ca000d214b1338f33df35996fa64690ed8ea3e4bd2538c30d677344"
+      "path": "StreamingAssets/WebPayload/runtime-1e51adc69eabbee67dfb.mbpack.gz",
+      "bytes": 256981,
+      "sha256": "1e51adc69eabbee67dfb7f2371e76b73566a8ea900041d3e008005299a7ad585"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-23d1b16003ca07447291.mbpack.gz",
-      "bytes": 2053213,
-      "sha256": "23d1b16003ca0744729167f1bd52208c4c599d0039382ba3a2c6747997d84120"
+      "path": "StreamingAssets/WebPayload/runtime-1edd3cec2dbc86849420.mbpack.gz",
+      "bytes": 7996753,
+      "sha256": "1edd3cec2dbc86849420a9ed2a27ea2c179cb147cac2866cdb311710f93a0b34"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-34811bd1f3ed6a7afa16.mbpack.gz",
-      "bytes": 383424,
-      "sha256": "34811bd1f3ed6a7afa16846e6297ae60447755077dff3f00266e3f183945cf7e"
+      "path": "StreamingAssets/WebPayload/runtime-2b42e18369b3ce4b79be.mbpack.gz",
+      "bytes": 2037600,
+      "sha256": "2b42e18369b3ce4b79bed20fa66c5de3e325e8b2394320b9c5b0bd6b84865ffc"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-37b1828fcb52b35bf515.mbpack.gz",
-      "bytes": 6617524,
-      "sha256": "37b1828fcb52b35bf5159fd8594b12c6bb88fcb0277f78a48563b97e43b8ebdd"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-37d01fe3f2449356e588.mbpack.gz",
-      "bytes": 1676294,
-      "sha256": "37d01fe3f2449356e5889b44fea042929bf21cc42677d16ade7cf41bf0b99048"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-3a6f733e67f95ea7fc6e.mbpack.gz",
-      "bytes": 5901199,
-      "sha256": "3a6f733e67f95ea7fc6ee7cf58d82de915ff5692c2564c797009b803401ab5e5"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-3b33d09f4a994af0a2c6.mbpack.gz",
-      "bytes": 2095955,
-      "sha256": "3b33d09f4a994af0a2c6fc3349ed223779f9f3925a7a7348c6204dec7f2d0abe"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-3e4ef1754c04dc6d0f3a.mbpack.gz",
-      "bytes": 5579187,
-      "sha256": "3e4ef1754c04dc6d0f3a8063081ad4872368ce70fb6c79ceb28c660284b3fbb2"
+      "path": "StreamingAssets/WebPayload/runtime-32a6e5c55d0d531bc992.mbpack.gz",
+      "bytes": 7235822,
+      "sha256": "32a6e5c55d0d531bc992f32818ac88d7eb34a82b5b11814e6d89b1d80d0ad633"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-4000444f13c26bd3964c.mbpack.gz",
@@ -456,9 +371,14 @@
       "sha256": "4000444f13c26bd3964c480f16fd5d7c707e45b5cea4e558b8e63e09e89a987f"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-4680c8a0c396ae5ff44c.mbpack.gz",
-      "bytes": 8147556,
-      "sha256": "4680c8a0c396ae5ff44c67eb77dee039a47781d367a7a31ce9b72a3c7c65161a"
+      "path": "StreamingAssets/WebPayload/runtime-4148cd8b30b5da476935.mbpack.gz",
+      "bytes": 1378511,
+      "sha256": "4148cd8b30b5da4769354e28bb26edad93ea78622b931e0749d108fd116b18aa"
+    },
+    {
+      "path": "StreamingAssets/WebPayload/runtime-47121dcde6ecd1d02a71.mbpack.gz",
+      "bytes": 3198474,
+      "sha256": "47121dcde6ecd1d02a7181a709be0ddb62f00e47d648d4f978101728ef1023e5"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-4c1d31de297d3311334c.mbpack.gz",
@@ -466,19 +386,14 @@
       "sha256": "4c1d31de297d3311334c4a3e21e7e10d552af1a0d56b1994df8958154ccab971"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-4f066d10f7e840f8b3d8.mbpack.gz",
-      "bytes": 2547906,
-      "sha256": "4f066d10f7e840f8b3d8244aa76da0f71ce382bd03392e3053d6674eaa6a2599"
-    },
-    {
       "path": "StreamingAssets/WebPayload/runtime-507933ee6ef49082389e.mbpack.gz",
       "bytes": 295336,
       "sha256": "507933ee6ef49082389e611195a03193d4579969ee17df84b71d72ad8bdd24ec"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-593cefbc84a579edc37f.mbpack.gz",
-      "bytes": 6463359,
-      "sha256": "593cefbc84a579edc37f5cc938139e98cdd2d76ccc5159eb7dd91446d52eaa91"
+      "path": "StreamingAssets/WebPayload/runtime-54b01c5f8f6e2afe3532.mbpack.gz",
+      "bytes": 8368413,
+      "sha256": "54b01c5f8f6e2afe353237d54d0f2fc4e4a875d95f57ff6624912537ff47e8a0"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-5f882fa282236a0152b5.mbpack.gz",
@@ -491,19 +406,9 @@
       "sha256": "6366ffa0879a87a6e64e329aa5450fcbb1abf4815ee7bc88529fdcf728bbcb0a"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-679c513cb45d6202aaac.mbpack.gz",
-      "bytes": 7790744,
-      "sha256": "679c513cb45d6202aaaca413eb31ab38c04a03161ddce51587c89ddf56c5b4a0"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-6a1d38d6de92f75a8ddc.mbpack.gz",
-      "bytes": 2143119,
-      "sha256": "6a1d38d6de92f75a8ddc3c0721d683ca7e340d454f6af2bc65ccfac3c09a39b7"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-6b78e9ca484af57b9359.mbpack.gz",
-      "bytes": 256810,
-      "sha256": "6b78e9ca484af57b9359c2f1606348ea9e68aed234f1ce92bb399965758c2819"
+      "path": "StreamingAssets/WebPayload/runtime-6690cc335080771544aa.mbpack.gz",
+      "bytes": 1232271,
+      "sha256": "6690cc335080771544aa36167103cda552f4b166c5b4324fee5b62f3041ea453"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-7217fad2710833c5773b.mbpack.gz",
@@ -516,9 +421,14 @@
       "sha256": "7375b805586be6bcbbf63dd4d7779542013ea3e088523ded1f49161f6b089d0c"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-7a6fa47f562a279e6a1b.mbpack.gz",
-      "bytes": 1298245,
-      "sha256": "7a6fa47f562a279e6a1b84913308bdda812a67375f0fe750d5d43987dd43a9b7"
+      "path": "StreamingAssets/WebPayload/runtime-75bf6d633dffdda1a1c0.mbpack.gz",
+      "bytes": 8159611,
+      "sha256": "75bf6d633dffdda1a1c01d0fc748d9d28c06f4965933812dd936e1e23cbfffd8"
+    },
+    {
+      "path": "StreamingAssets/WebPayload/runtime-7639d24a93cff9e3bb60.mbpack.gz",
+      "bytes": 2603202,
+      "sha256": "7639d24a93cff9e3bb607ddd1b9cdd45a492cf9f2206bf74f6ed874480f21407"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-8650e6782181170613c0.mbpack.gz",
@@ -526,19 +436,14 @@
       "sha256": "8650e6782181170613c06040be7da3857b1e2eb328e02a1429dbae2baf760b03"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-8feb01b7267e1f465acb.mbpack.gz",
-      "bytes": 337818,
-      "sha256": "8feb01b7267e1f465acb9db81839d528bc9f9d6177894909823434a8a3ac561e"
+      "path": "StreamingAssets/WebPayload/runtime-90af4bc85c6e836e821e.mbpack.gz",
+      "bytes": 9134341,
+      "sha256": "90af4bc85c6e836e821e040064a4368198ba2e5b415e69912fa82189e244bcad"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-9862bea706c70c4bc554.mbpack.gz",
-      "bytes": 4659099,
-      "sha256": "9862bea706c70c4bc554ca54070a4c65de3936aaedcea76a47f2927e6101c46c"
-    },
-    {
-      "path": "StreamingAssets/WebPayload/runtime-99e8bba9c02d38a3dbd8.mbpack.gz",
-      "bytes": 1289087,
-      "sha256": "99e8bba9c02d38a3dbd84e1058f2d86f0d8b2b8682f27f77a29f6e848f81ce7b"
+      "path": "StreamingAssets/WebPayload/runtime-958714864330f020e65f.mbpack.gz",
+      "bytes": 273311,
+      "sha256": "958714864330f020e65fde515e30aa29ca61e8384782aea780cdd3a67f7c1aa0"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-9c8f6489c16c80056f43.mbpack.gz",
@@ -546,24 +451,24 @@
       "sha256": "9c8f6489c16c80056f43bc1982e303f95cf8d66b5401f31f29134a8ff3b2128f"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-a59ab63898cddad99a54.mbpack.gz",
-      "bytes": 7831389,
-      "sha256": "a59ab63898cddad99a5453afe11fa03238fa136eef867208833285ae9ec34621"
+      "path": "StreamingAssets/WebPayload/runtime-a12fdd6328737e181a72.mbpack.gz",
+      "bytes": 8051409,
+      "sha256": "a12fdd6328737e181a7208921c67273a82e13553ef6d602872c5aaadb9a2b61d"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-b1ab8b20178dd6e3fe59.mbpack.gz",
-      "bytes": 6634542,
-      "sha256": "b1ab8b20178dd6e3fe598ff2524e21ab67e1b2f7b59519d10766b4d16410858f"
+      "path": "StreamingAssets/WebPayload/runtime-a1d889e56d7e23315693.mbpack.gz",
+      "bytes": 348478,
+      "sha256": "a1d889e56d7e23315693cace1abfef4d4df27f306e986fdaa3a806218a5422cc"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-b355efac1a4cdefafcc2.mbpack.gz",
-      "bytes": 8634837,
-      "sha256": "b355efac1a4cdefafcc262b5d242d866b93488c38d429efe429432dadf84c434"
+      "path": "StreamingAssets/WebPayload/runtime-a47cd4bb83978d197ed9.mbpack.gz",
+      "bytes": 7794749,
+      "sha256": "a47cd4bb83978d197ed96f7de5064ceffa6687f1f475b404d2ac758b39c4fd4e"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-b9cc7559a92738835806.mbpack.gz",
-      "bytes": 7927458,
-      "sha256": "b9cc7559a92738835806a417927d4511b32873f030bcd717e732dc762a023c01"
+      "path": "StreamingAssets/WebPayload/runtime-af078b63eff7fd3449b5.mbpack.gz",
+      "bytes": 2125076,
+      "sha256": "af078b63eff7fd3449b530f063f872661fdb6035c519ee018eb967837e97f98c"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-ba65f141d4d1885dc0d8.mbpack.gz",
@@ -571,24 +476,29 @@
       "sha256": "ba65f141d4d1885dc0d89dc9cbcff365c642b97bb2c5f514abaa1ed5c371e42c"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-c7a6da986fd1aca48d8a.mbpack.gz",
-      "bytes": 4140101,
-      "sha256": "c7a6da986fd1aca48d8a29382488478699bb8a13beef93794ae4bdefffa34a00"
+      "path": "StreamingAssets/WebPayload/runtime-c5b78177d722d94b72bf.mbpack.gz",
+      "bytes": 531308,
+      "sha256": "c5b78177d722d94b72bf298c90ac03dde8a2d22e85eea5207318093e9bf4248c"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-c97359896be93a06f717.mbpack.gz",
-      "bytes": 7283422,
-      "sha256": "c97359896be93a06f717010422e47086a555c654b134684565a9ebaf2a9b08ae"
+      "path": "StreamingAssets/WebPayload/runtime-c7b4d9b04751b2fc13b0.mbpack.gz",
+      "bytes": 7744174,
+      "sha256": "c7b4d9b04751b2fc13b041af155edb1899ed83f0107326a2bb0fd84bf2caef38"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-daf24f9875cbe04e7a07.mbpack.gz",
-      "bytes": 6138995,
-      "sha256": "daf24f9875cbe04e7a070ce513ab1438b2da940ec895122c95d1fc085e369773"
+      "path": "StreamingAssets/WebPayload/runtime-c825f202cdcbf5f5256b.mbpack.gz",
+      "bytes": 8252901,
+      "sha256": "c825f202cdcbf5f5256b166dfde2396545aa2db667caeb3cc282d9e90101c948"
     },
     {
-      "path": "StreamingAssets/WebPayload/runtime-de87ac69eb26204c1fd7.mbpack.gz",
-      "bytes": 4601965,
-      "sha256": "de87ac69eb26204c1fd7cedaa02827cbc455ff2c5858c0e214a645a84cd1c02c"
+      "path": "StreamingAssets/WebPayload/runtime-c8ef0ce0eb70432e6f03.mbpack.gz",
+      "bytes": 445643,
+      "sha256": "c8ef0ce0eb70432e6f03c861a98c9af29b7763634dcbe87f50bfe1659088fdda"
+    },
+    {
+      "path": "StreamingAssets/WebPayload/runtime-dd437b29d37258d259d2.mbpack.gz",
+      "bytes": 8370252,
+      "sha256": "dd437b29d37258d259d2d5ce5a0d46eac502d75335b17c0b96b7d12bd3c24508"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-e16cd972da2c6ec3a884.mbpack.gz",
@@ -596,9 +506,19 @@
       "sha256": "e16cd972da2c6ec3a88415a752fa41ec163a5354d60ad6e6961db525d1f97226"
     },
     {
+      "path": "StreamingAssets/WebPayload/runtime-eaddfa5db0c4d78b91aa.mbpack.gz",
+      "bytes": 2126088,
+      "sha256": "eaddfa5db0c4d78b91aa7a5219dcc552ac935f92ceda2d0ae3bec0e78eed9c8b"
+    },
+    {
       "path": "StreamingAssets/WebPayload/runtime-f0b45655af74f8918a05.mbpack.gz",
       "bytes": 58739,
       "sha256": "f0b45655af74f8918a05f840239a8c5f082b58ffbf585da103658697566d60ee"
+    },
+    {
+      "path": "StreamingAssets/WebPayload/runtime-f99effd72cb406b7a366.mbpack.gz",
+      "bytes": 7792875,
+      "sha256": "f99effd72cb406b7a3667c291d09f86b72c398c197de1e113d1f7e81ab65c6c9"
     },
     {
       "path": "StreamingAssets/WebPayload/runtime-fb5b2c5c7940dd66788b.mbpack.gz",
@@ -618,14 +538,14 @@
     {
       "path": "build-info.json",
       "bytes": 144,
-      "sha256": "dd80d2f9545dea577e9cd4456365a5bf949f1e48c4b4d9de67be5612d0669b7e"
+      "sha256": "4b0fcbe1e7e80f1cd1052959c721f9a038663eb270b1216b3755e4fef102fbc1"
     },
     {
       "path": "index.html",
-      "bytes": 7452,
-      "sha256": "77ac1732e572ed2f97b2977a32a17d30b59c3b7cca18a583837191f2d938cec4"
+      "bytes": 9509,
+      "sha256": "c263c9fc829a30af0a91e2842d01d77cddc0cc0bfc4ef9f25fbfd1c788787b68"
     }
   ],
-  "totalBytes": 349314597,
-  "siteBytes": 949091684
+  "totalBytes": 286933880,
+  "siteBytes": 886710967
 }
